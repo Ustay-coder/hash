@@ -159,3 +159,10 @@ Fix PostgreSQL integration type reference issues
 - Yarn workspaces: install a dependency in the relevant workspace, not at the root.
 
 File placement for TypeScript modules is covered by the `fractal-file-structuring` skill.
+
+<!-- mergegrade:rules -->
+## Code quality (MergeGrade)
+
+Follow the rules in `.mergegrade/ai-rules.md` when you write or change TypeScript or JavaScript or Python in this repository.
+To raise a pull request's MergeGrade grade, follow `.claude/skills/mergegrade-fix/SKILL.md`.
+<!-- /mergegrade:rules -->
